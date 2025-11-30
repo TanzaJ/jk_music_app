@@ -1,0 +1,51 @@
+import yaml
+import yt_dlp
+
+
+def ymlExtractor(url: str):
+    with open(url.strip()) as fileStream:
+        try:
+            yamlFile = yaml.safe_load(fileStream)
+
+            print(f"{yamlFile}, {yamlFile}")
+            return yamlFile["config"], yamlFile["music"]
+        except yaml.YAMLError as exc:
+            print(exc)
+
+
+def processSong(playlistName: str, music: str, base_location: str, songFormat: str):
+
+    output_location = f"{base_location}/%({playlistName})/%(title)s.%(ext)s"
+    print(songFormat)
+    ydl_opts = {
+        "embedthumbnail": True,
+        "extractaudio": True,
+        "audioformat": songFormat,
+        "embedmetadata": True,
+        "audioquality": 0,
+        "format": "bestaudio",
+        "output": output_location,
+    }
+
+    # with yt_dlp.YoutubeDL(ydl_opts) as ydl:
+    #     ydl.download(music)
+
+
+if __name__ == "__main__":
+    file = "tests/test.yml"
+    vConfig, vMusic = ymlExtractor(file)
+
+    print(vConfig["base_location"])
+    print(vConfig["format"])
+    for playlist in vMusic:
+        for key, value in playlist.items():
+            if isinstance(value, str):
+                print("hello")
+                processSong(key, value, vConfig["base_location"], vConfig["format"])
+            elif isinstance(value, list):
+                for key, value2 in playlist.items():
+                    for song in value2:
+                        processSong(
+                            key, song, vConfig["base_location"], vConfig["format"]
+                        )
+    print("App finished executing")

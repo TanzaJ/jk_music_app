@@ -1,0 +1,25 @@
+sudo yt-dlp --playlist-start 1079 --cookies ./youtube-dlp/cookies.txt -f 'bestvideo+bestaudio' --merge-output-format mp4 --restrict-filenames -o './youtube-dlp/videos/%(title)s.%(ext)s' --exec 'if [[ "%(duration)s" -le 60 ]]; then mv "{}" "$(dirname"{}")/short-$(basename "{}")"; fi' "https://www.youtube.com/playlist?list=LL"
+
+sudo yt-dlp --cookies ~/youtube-dlp/cookies.txt --embed-metadata --embed-chapters -f "bv*[ext=mp4]+ba[ext=m4a]/b[ext=mp4]" --merge-output-format mp4 --convert-thumbnails jpg --embed-thumbnail --download-archive "/mnt/g/liked/current/archive.log" --restrict-filenames -o "/mnt/g/liked/current/%(title)s.%(ext)s" "https://www.youtube.com/playlist?list=LL"
+
+
+sudo yt-dlp --embed-chapters  --cookies ./youtube-dlp/cookies.txt -f 'bestvideo+bestaudio' --merge-output-format mp4 --restrict-filenames -o './youtube-dlp/videos/%(title)s.%(ext)s' --exec 'if [[ %(duration)s" -le 60 ]]; then mv "{}" "$(dirname"{}")/short-$(basename "{}")"; fi' --playlist-end 4 "https://www.youtube.com/playlist?list=LL"
+
+sudo yt-dlp --embed-chapters --cookies /home/tanzaj/youtube-dlp/cookies.txt -f "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best" --merge-output-format mp4 --restrict-filenames -o '/mnt/c/Users/James\ Kawashima/Videos/ytdlp/%(title)s.%(ext)s' --verbose --playlist-end 4 "https://www.youtube.com/playlist?list=LL"
+
+cp ../../mnt/c/Users/James\ Kawashima/Downloads/cookies.txt youtube-dlp/
+
+YT music playlist
+https://music.youtube.com/playlist?list=PLvWUAt5uuwb9FUYzmvYfvFOZ_9xHadZ9V&si=I34V-OalLbulzgY5
+
+sudo yt-dlp --embed-metadata --embed-chapters --embed-subs --embed-thumbnail -f 'bestvideo+bestaudio' --merge-output-format mp4 --restrict-filenames -o "../../mnt/c/Users/James Kawashima/Videos/yt_liked_videos/%(title)s.%(ext)s" "https://music.youtube.com/playlist?list=PLvWUAt5uuwb9FUYzmvYfvFOZ_9xHadZ9V&si=I34V-OalLbulzgY5"
+
+sudo yt-dlp --cookies ~/youtube-dlp/cookies.txt --embed-chapters -f 'bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best' --merge-output-format mp4 --restrict-filenames --sponsorblock-remove all,-sponsor -o "/mnt/g/liked/01_12_24/%(title)s.%(ext)s" "https://www.youtube.com/watch?v=pd6ctfNsveg"
+
+sudo yt-dlp --cookies ~/youtube-dlp/cookies.txt "https://www.youtube.com/watch?v=pd6ctfNsveg"
+// Download audio
+sudo yt-dlp --embed-chapters --cookies /home/tanzaj/youtube-dlp/cookies.txt --embed-thumbnail -f bestaudio -x --audio-format mp3 --audio-quality 320k --restrict-filenames -o "/mnt/c/Users/James Kawashima/Videos/ytdlp/%(title)s.%(ext)s" --verbose (link)
+
+
+sudo yt-dlp --cookies ~/youtube-dlp/cookies.txt --embed-metadata --embed-chapters -f "bv*[ext=mp4]+ba[ext=m4a]/b[ext=mp4]" --merge-output-format mp4 --convert-thumbnails jpg --restrict-filenames -o "/mnt/g/liked/01_12_24/%(title)s.%(ext)s" "https://www.youtube.com/playlist?list=LL"
+

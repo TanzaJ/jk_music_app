@@ -1,0 +1,9 @@
+config:
+  base_location: "./videos/"
+  format: "mp3"
+  quality: "best"
+music:
+  - jp_other: "https://music.youtube.com/playlist?list=PLvWUAt5uuwb83GC4vNasteFTHCOYilX9S"
+  - classical:
+      - "https://music.youtube.com/watch?v=RwNx9BKkF3U&si=EoKWFAQZx7b7T8sT"
+      - "https://music.youtube.com/watch?v=Uu9V4gFoTAA&si=JYMgpfqiUZUdCxJ1"
