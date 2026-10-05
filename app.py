@@ -1,6 +1,6 @@
 import yaml
 import yt_dlp
-
+import shutil
 
 def ymlExtractor(url: str):
     with open(url.strip()) as fileStream:
@@ -14,21 +14,29 @@ def ymlExtractor(url: str):
 
 
 def processSong(playlistName: str, music: str, base_location: str, songFormat: str):
-
+    cookies_loacation = "ytdlp_resources/youtube-dlp/cookies.txt"
     output_location = f"{base_location}/%({playlistName})/%(title)s.%(ext)s"
     print(songFormat)
+
+    deno_path = shutil.which("deno")
+
+    print(cookies_loacation)
+
     ydl_opts = {
         "embedthumbnail": True,
         "extractaudio": True,
-        "audioformat": songFormat,
+        #"audioformat": songFormat,
         "embedmetadata": True,
         "audioquality": 0,
-        "format": "bestaudio",
+        "format": songFormat,
         "output": output_location,
+        "js_runtimes": {'deno': {'path': f"{deno_path}"}},
+        "remote_components": ["ejs:github"],
+        'cookiefile': cookies_loacation,
     }
 
-    # with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-    #     ydl.download(music)
+    with yt_dlp.YoutubeDL(ydl_opts) as ydl:
+        ydl.download(music)
 
 
 if __name__ == "__main__":
