@@ -12,10 +12,9 @@ def ymlExtractor(url: str):
         except yaml.YAMLError as exc:
             print(exc)
 
-
 def processSong(playlistName: str, music: str, base_location: str, songFormat: str):
     cookies_loacation = "ytdlp_resources/youtube-dlp/cookies.txt"
-    output_location = f"{base_location}/%({playlistName})/%(title)s.%(ext)s"
+    output_location = f"{base_location}/{playlistName}/%(title)s.%(ext)s"
     print(songFormat)
 
     deno_path = shutil.which("deno")
@@ -23,12 +22,15 @@ def processSong(playlistName: str, music: str, base_location: str, songFormat: s
     print(cookies_loacation)
 
     ydl_opts = {
+    "format": "bestaudio/best",
+    "postprocessors": [{
+        "key": "FFmpegExtractAudio",
+        "preferredcodec": songFormat,
+        "preferredquality": "0",
+    }],
+    "postprocessor_args": ["-metadata", "title=%(title)s"],  # optional
         "embedthumbnail": True,
-        "extractaudio": True,
-        #"audioformat": songFormat,
         "embedmetadata": True,
-        "audioquality": 0,
-        "format": songFormat,
         "output": output_location,
         "js_runtimes": {'deno': {'path': f"{deno_path}"}},
         "remote_components": ["ejs:github"],

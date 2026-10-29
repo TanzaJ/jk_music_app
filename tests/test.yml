@@ -1,5 +1,5 @@
 config:
-  base_location: "videos/"
+  base_location: "videos"
   format: "mp3/bestaudio/best"
   quality: "best"
 music:
