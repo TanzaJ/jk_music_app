@@ -182,7 +182,6 @@ github.com	FALSE	/	TRUE	1801033917	saved_user_sessions	89648605%3AZK3e36LXATxdSN
 github.com	FALSE	/	TRUE	1794463916	user_session	ZK3e36LXATxdSNYBeMJT0lNlKpurdEa4iGki13ftKwDGnzyf
 github.com	FALSE	/	TRUE	1794463916	__Host-user_session_same_site	ZK3e36LXATxdSNYBeMJT0lNlKpurdEa4iGki13ftKwDGnzyf
 github.com	FALSE	/	TRUE	0	_gh_sess	qphkddBhMNPMVvaS1NVhLYSZHi1Ysk%2FrhEjhc%2FaJU2RDTiYSdER2gY0TH1QwFM2U5%2BqmRBuhag0zHm8iTTvBDh9dKnr58Huy6UgZIq2Ho7WeL1xUY9sGzWiOjr6zkN4JNnZUiNNYkXPXfIti5TzNcDrd3RctjVyfLlHcHD8vDZG5LiFPd53FgLhSOzlO2LjgNxR0UuTktFGKgzqFnXSDkaMGpqvny0%2BtHve3cUs0mpEQqOBsXnEZtsd0b7XgPQrUQGMVGiX6YdKGSFGZwVjqLOEFm4vDYZXZjkQEYsCxw7IKXUB6qNl3Og%3D%3D--VgeABO2CB9IPLmO3--%2FXwkglMJD1asB5HF9scrcA%3D%3D
-github.com	FALSE	/	TRUE	1793330746	_dd_s_v2	isExpired=1&c=0
 .yesstyle.com	TRUE	/	TRUE	1800734403	locale	en
 .yesstyle.com	TRUE	/	TRUE	1800734079	yshsdb	true
 .yesstyle.com	TRUE	/	TRUE	1800734403	yshccmfg	true
@@ -1120,20 +1119,20 @@ www.cbr.com	FALSE	/	FALSE	1810394451	articlesLimitRate	%7B%22visited_links%22%3A
 www.cbr.com	FALSE	/	FALSE	1810394452	promotionVisitedLinks	%7B%22allPages%22%3A%5B%5D%2C%22articlePages%22%3A%5B%7B%22permalink%22%3A%22%5C%2Fwitch-hat-atelier-episode-3-release-date%5C%2F%22%2C%22timestamp%22%3A1775834448%7D%5D%2C%22loginPages%22%3A%5B%5D%2C%22ratingPages%22%3A%5B%5D%2C%22muralPages%22%3A%5B%5D%2C%22homePages%22%3A%5B%5D%7D
 .bose.com	TRUE	/	FALSE	1811038435	forterToken	28195bf266714d6d850a7a04cf2118e0_1776478435250_282_UAS9_15ck
 www.viarail.ca	FALSE	/	FALSE	1808029213	search_station	{"origin":"TRTO","originName":"TORONTO UNION STATION, ON","destination":"MTRL","destinationName":"MONTRÉAL, QC"}
-.youtube.com	TRUE	/	TRUE	1808879279	VISITOR_PRIVACY_METADATA	CgJDQRIEGgAgEg%3D%3D
+.youtube.com	TRUE	/	TRUE	1808891585	VISITOR_PRIVACY_METADATA	CgJDQRIEGgAgEg%3D%3D
 .youtube.com	TRUE	/	TRUE	1808805399	__Secure-ROLLOUT_TOKEN	CP2K9IL3gaLAFBDJmYn264SVAxjNwIa_xd6XAw%3D%3D
 .youtube.com	TRUE	/	FALSE	0	PREF	tz=UTC&f5=30000&f7=100&repeat=NONE&volume=10&f6=400&hl=en
 .youtube.com	TRUE	/	TRUE	1824854869	__Secure-1PSIDTS	sidts-CjQBnJZzas0xrdQxi2Hf3_XgDCz7xQWRsGDYv17KxJXyUky9LYFyti0hguWLTLjFd2jyjiehEAA
 .youtube.com	TRUE	/	TRUE	1824854869	__Secure-3PSIDTS	sidts-CjQBnJZzas0xrdQxi2Hf3_XgDCz7xQWRsGDYv17KxJXyUky9LYFyti0hguWLTLjFd2jyjiehEAA
 .youtube.com	TRUE	/	TRUE	1826138851	__Secure-3PAPISID	Ht1IM0LLQcfGAbFY/AOQnUF85-nsykJPUE
 .youtube.com	TRUE	/	TRUE	1826138851	__Secure-3PSID	g.a000DgkbMBZgrnaerJOeGe0xHwJXdMl_Q0LvvGRsOJIWjWvCL9pBwiED-nPlWojS9YIsPKTTFwACgYKAScSARUSFQHGX2Mi-5mRO47oXAgRvvhH1y653hoVAUF8yKo7OudjvfMvbhV0YYhICdML0076
-.youtube.com	TRUE	/	TRUE	1824856059	__Secure-3PSIDCC	APD_SKHSl3AoB3KZzGEyHnSJexVeYdwXfFheHQWPWdnTAQ47bvJscnJuO6_FjElA0fV7YZFGkJ0
+.youtube.com	TRUE	/	TRUE	1824866227	__Secure-3PSIDCC	APD_SKHfwH3-TC4SxW5lN3XNOVsUIOlxgIUcQeYbcdswYBM4SzdyP2dxSwQNzNuF7RNpudVtKaE
 .youtube.com	TRUE	/	TRUE	1809066483	NID	CtwBCAESjgEBM9AglzsLElYy8lwnMdhGsekIMEo_1uVLdp4JUK7w8NmyAe1XfCYez8aQssY41l3TRaadx7MrFVs5fduqgd1o1SgvkcuVGycaDnx6AnIPBdyzzU75oYyUnTvJSUseq2C7aLuz-G5geajmTPc6p3NwebkiwWLKD8WWhG86ZONW0UoGOnf6ylbIQdZBqX0tKAEyRQFwSkLPf28Q5aPdaMtoUTpgGTcoigf8qHTOGf1hRKnqFQWqfvZB7Swsu4AVrhPX6y0IuoxZbUlo7ytum4W8gaHy1_9LAw
 .youtube.com	TRUE	/	TRUE	1808872168	__Secure-YNID	CuQBCAUSlgEBDB6PDGJVrFALOiT-lIORP_EjAfwlMi9N5D2q_RHNCNhBjrZEynnStngU6Yyg9dCq0iNyuWK80SM046nr_yFp7AbSUW2hmzCsEKO7baPPk6uAyMGnQ05sSjHsZzI8YGw51mpUzg3f_6twRaKyQQA-9hSxYSRZgT3uKYt7bkAe60WQXkbNKtpmt_2qK3o01rQ5I2_e7aMoBTJFARxY9Wr_oINHegadNUlUrMKDFO8UpT8qfjVrkzpgAnItg-J911uRSGiO7XStSpOaRtmAeCUZMCM9sDgWsyOsKRG7atQD
-.youtube.com	TRUE	/	TRUE	1808879279	VISITOR_INFO1_LIVE	eK_y80E15Gc
+.youtube.com	TRUE	/	TRUE	1808891585	VISITOR_INFO1_LIVE	eK_y80E15Gc
 .youtube.com	TRUE	/	TRUE	1806521998	__Secure-BUCKET	CMsC
 .youtube.com	TRUE	/	TRUE	0	SOCS	CAI
-.youtube.com	TRUE	/	TRUE	1793328551	GPS	1
+.youtube.com	TRUE	/	TRUE	1793340758	GPS	1
 accounts.google.com	FALSE	/	TRUE	1827561269	__Host-GAPS	1:4jndAG67jrv8gpoDY6qxWsvMj-Bnmvg728W6jhISrGN9td78IOV08HUk3ZBT-zg0KS6gM0axlb07Kf63CtWzX9WGdLZIyA:ykHoTCxMBeWjNuWP
 accounts.google.com	FALSE	/	TRUE	1823489729	ACCOUNT_CHOOSER	AFx_qI6yh88Pgx2mt_WQRyXB9D0elO5-1gO8WGluJXkBjpOBBarV1x3p0DMBSULNm6UBGEB_NXWmI-H_FbAn2WrNeyewJDg_gIKyrxV5x2A6wy1EP4n2l2Fn_coLLukO7-BiiF-BgOyCKiu48EizK5WSr2J7sBhRsc7Z4nSwK6cvnZFWepM2R-GU88lSVG_pnzJnaDf3UxsQ20fklvc0-mD5ODfl25H8yWOEpOsm5vT4Xx2QkBq5D1qWQTXyJj9eGaw2FTasxltj5eq7kVOOlA9MfU4Buq4u8WxMV7y_IeJZJqN3VAlRM2S4vO5Wsz4Nl4BW_1_N5lJhe5hwXCfeFhLckSn7eS-2mr7Opb-uw6iLuhEYLW9vyn7_JpueIWlms8Erk0COkjsV
 accounts.google.com	FALSE	/	TRUE	1823489814	SMSV	ADHTe-D4bVmnj_zuYimxJhe_nf1A6XKF2d2TinBK-1vEq0SPwTN7Eq9o0iyXF9lMX4lg3hc_SV1LNSuucUzwrc0bWu9_Sw1BJw
@@ -1647,7 +1646,6 @@ www.criterion.com	FALSE	/	TRUE	1794525651	criterion_session	eyJpdiI6IjRKUXBTMzRj
 .criterionchannel.com	TRUE	/	FALSE	1824852035	OptanonAlertBoxClosed	2026-10-29T23:20:35.819Z
 www.ign.com	FALSE	/	FALSE	0	geoCC	CA
 www.ign.com	FALSE	/	FALSE	0	geoRC	QC
-www.ign.com	FALSE	/	FALSE	1793332799	pv	2
 www.ign.com	FALSE	/	FALSE	1803684255	_pgabp	1793316255
 .ign.com	TRUE	/	TRUE	1798500255	noauth	1793316255520
 .ign.com	TRUE	/	FALSE	1827876255	OptanonConsent	isGpcEnabled=1&datestamp=Thu+Oct+29+2026+19%3A24%3A15+GMT-0400+(Eastern+Daylight+Time)&version=202609.2.0&browserGpcFlag=1&isDntEnabled=0&isIABGlobal=false&consentId=e9743b7a-3f66-4087-8606-855fdca72d2a&interactionCount=1&isAnonUser=1&prevHadToken=0&intType=7&genVendors=&landingPath=https%3A%2F%2Fwww.ign.com%2Farticles%2Fwildwood-is-getting-a-4k-steelbook-up-for-preorder-now&GPPCookiesCount=1&gppSid=7&groups=C0001%3A1%2CC0002%3A0%2CC0003%3A0%2COSSTA_BG%3A0%2CC0004%3A0&crTime=1793316255925

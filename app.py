@@ -32,6 +32,7 @@ def processSong(playlistName: str, music: str, base_location: str, songFormat: s
 
     }, {'key': 'EmbedThumbnail'}],
     "postprocessor_args": ["-metadata", "title=%(title)s"],  # optional
+        'download_archive': 'archive.txt',
         "outtmpl": {"default": output_location},   # dict form = unambiguous
         "output": output_location,
         "js_runtimes": {'deno': {'path': f"{deno_path}"}},
