@@ -31,9 +31,9 @@ def processSong(playlistName: str, music: str, base_location: str, songFormat: s
         "preferredquality": "0",
 
     }, {'key': 'EmbedThumbnail'}],
-    "postprocessor_args": ["-metadata", "title=%(title)s"],  # optional
+    "postprocessor_args": ["-metadata", "title=%(title)s"],
         'download_archive': 'archive.txt',
-        "outtmpl": {"default": output_location},   # dict form = unambiguous
+        "outtmpl": {"default": output_location},
         "output": output_location,
         "js_runtimes": {'deno': {'path': f"{deno_path}"}},
         "remote_components": ["ejs:github"],
